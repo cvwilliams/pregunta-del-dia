@@ -6,6 +6,16 @@ Pregunta del día ("question of the day") is a small app for practising Spanish.
 
 It runs as an installable web app (PWA) that works offline. The deck is also a self-contained [Preact](https://preactjs.com) component you can drop into your own site.
 
+<!-- One row: GitHub scrolls a table sideways when it's wider than the page. -->
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/deck.webp" width="280" alt="The face-down green Todas deck, “Toca para sacar una carta”, above Barajar, the history and the row of deck packs."><br><sub>Pick a deck</sub></td>
+    <td align="center"><img src="docs/screenshots/card.webp" width="280" alt="A drawn card from the Imagina deck: ¿Qué harías si te dieran un año sin obligaciones? Below it, Otra carta, Barajar and the history."><br><sub>Draw a card</sub></td>
+    <td align="center"><img src="docs/screenshots/help-dark.webp" width="280" alt="Dark mode: a card from Día a día with its help open, showing the English translation, three vocabulary pairs and a sentence starter."><br><sub>Help, in dark mode</sub></td>
+    <td align="center"><img src="docs/screenshots/history.webp" width="280" alt="The history as a list, grouped under Hoy, Ayer and an earlier date, each card marked with its deck’s colour and two of them saved with a star."><br><sub>History</sub></td>
+  </tr>
+</table>
+
 ## Features
 
 - **Themed decks:** Día a día, Comida, Sobre ti, Relaciones, Trabajo y estudios, Tiempo libre, Cultura y viajes, Opiniones y debate and Imagina, plus **Todas**, which combines them. Pick one from the row of card packs along the bottom; each deck has its own card-back colour (Todas keeps the green). A card drawn from any deck is gone from every deck it's in until you put it back.
@@ -25,9 +35,10 @@ It runs as an installable web app (PWA) that works offline. The deck is also a s
 The quickest way to run it is with Docker, so you don't need Node installed:
 
 ```bash
-make dev       # dev server at http://localhost:5173
-make build     # type-check and build the PWA into dist/
-make preview   # build, then serve dist/ at http://localhost:4173
+make dev          # dev server at http://localhost:5173
+make build        # type-check and build the PWA into dist/
+make preview      # build, then serve dist/ at http://localhost:4173
+make screenshots  # retake the screenshots above and the install dialog's
 ```
 
 These wrap `docker compose`. Your source folder is mounted into the container, and `node_modules` lives in a Docker volume. To start fresh, run `docker compose down -v`.
@@ -197,6 +208,8 @@ scripts/make_icons.py   icon generator (run with `make icons`)
 scripts/subset_font.py  font subsetter (run with `make font`)
 scripts/question-stats.mjs  progress per deck and level (`make stats`)
 scripts/add_questions.py    appends a batch of cards to a deck (see docs/writing-questions.md)
+scripts/screenshots.mjs     takes the screenshots (`make screenshots`)
+docs/screenshots/       the screenshots in this README
 vite.config.ts          Vite and PWA setup
 firebase.json           Firebase Hosting site and caching rules
 Dockerfile, compose.yaml, Makefile   Docker-based dev and build

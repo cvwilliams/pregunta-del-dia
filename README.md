@@ -6,13 +6,14 @@ Pregunta del día ("question of the day") is a small app for practising Spanish.
 
 It runs as an installable web app (PWA) that works offline. The deck is also a self-contained [Preact](https://preactjs.com) component you can drop into your own site.
 
-<!-- One row: GitHub scrolls a table sideways when it's wider than the page. -->
+<!-- One row that scrolls sideways: GitHub scrolls a table that's wider than the page.
+     Each screenshot sits in its own small table, or GitHub would shrink the images to fit. -->
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/deck.webp" width="280" alt="The face-down green Todas deck, “Toca para sacar una carta”, above Barajar, the history and the row of deck packs."><br><sub>Pick a deck</sub></td>
-    <td align="center"><img src="docs/screenshots/card.webp" width="280" alt="A drawn card from the Imagina deck: ¿Qué harías si te dieran un año sin obligaciones? Below it, Otra carta, Barajar and the history."><br><sub>Draw a card</sub></td>
-    <td align="center"><img src="docs/screenshots/help-dark.webp" width="280" alt="Dark mode: a card from Día a día with its help open, showing the English translation, three vocabulary pairs and a sentence starter."><br><sub>Help, in dark mode</sub></td>
-    <td align="center"><img src="docs/screenshots/history.webp" width="280" alt="The history as a list, grouped under Hoy, Ayer and an earlier date, each card marked with its deck’s colour and two of them saved with a star."><br><sub>History</sub></td>
+    <td><table><tr><td align="center"><img src="docs/screenshots/deck.webp" width="280" alt="The face-down green Todas deck, “Toca para sacar una carta”, above Barajar, the history and the row of deck packs."><br><sub>Pick a deck</sub></td></tr></table></td>
+    <td><table><tr><td align="center"><img src="docs/screenshots/card.webp" width="280" alt="A drawn card from the Imagina deck: ¿Qué harías si te dieran un año sin obligaciones? Below it, Otra carta, Barajar and the history."><br><sub>Draw a card</sub></td></tr></table></td>
+    <td><table><tr><td align="center"><img src="docs/screenshots/help-dark.webp" width="280" alt="Dark mode: a card from Día a día with its help open, showing the English translation, three vocabulary pairs and a sentence starter."><br><sub>Help, in dark mode</sub></td></tr></table></td>
+    <td><table><tr><td align="center"><img src="docs/screenshots/history.webp" width="280" alt="The history as a list, grouped under Hoy, Ayer and an earlier date, each card marked with its deck’s colour and two of them saved with a star."><br><sub>History</sub></td></tr></table></td>
   </tr>
 </table>
 
